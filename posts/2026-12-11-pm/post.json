@@ -1,0 +1,14 @@
+{
+  "day": 5,
+  "exam": "Supervisor ICDS (Women & Child Development) – 2025",
+  "question": "താഴെ പറയുന്നവയിൽ ജീവകം B2 (Vitamin B2) എന്നറിയപ്പെടുന്നത് ഏത്?",
+  "options": ["തയാമിൻ (Thiamine)", "പിരിഡോക്സിൻ (Pyridoxine)", "റൈബോഫ്ലേവിൻ (Riboflavin)", "കോബാലമിൻ (Cobalamin)"],
+  "answer": "C",
+  "explanation": [
+    "ജീവകം B2-ന്റെ രാസനാമം റൈബോഫ്ലേവിൻ; ഇത് ജലത്തിൽ ലയിക്കുന്ന B-കോംപ്ലക്സ് ജീവകമാണ്.",
+    "പാൽ, മുട്ട, ഇലക്കറികൾ എന്നിവ പ്രധാന സ്രോതസ്സുകൾ.",
+    "അഭാവത്തിൽ ചുണ്ടിന്റെ കോണുകളിൽ വിണ്ടുകീറൽ, നാക്കിൽ വീക്കം എന്നിവ ഉണ്ടാകുന്നു.",
+    "B1 – തയാമിൻ (ബെറിബെറി), B6 – പിരിഡോക്സിൻ, B12 – കോബാലമിൻ (കൊബാൾട്ട് അടങ്ങിയത്)."
+  ],
+  "source": "NCERT Class VI Science – Components of Food; SCERT Kerala Basic Science; NIH ODS"
+}
