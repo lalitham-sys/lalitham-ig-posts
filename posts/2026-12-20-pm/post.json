@@ -1,0 +1,14 @@
+{
+  "day": 23,
+  "exam": "LDC / Time Keeper (Kerala Water Authority) – 2025",
+  "question": "പൈറോലുസൈറ്റ് (Pyrolusite) ഏത് ലോഹത്തിന്റെ ഓക്സൈഡ് അയിരാണ്?",
+  "options": ["ഇരുമ്പ്", "അലുമിനിയം", "സിങ്ക്", "മാംഗനീസ്"],
+  "answer": "D",
+  "explanation": [
+    "പൈറോലുസൈറ്റ് = MnO2 (മാംഗനീസ് ഡയോക്സൈഡ്); ഏകദേശം 63% മാംഗനീസ് അടങ്ങിയ പ്രധാന അയിര്.",
+    "ലോകത്തെ മാംഗനീസ് അയിരിന്റെ 90–95% ഇരുമ്പ്–ഉരുക്ക് നിർമ്മാണത്തിനാണ് ഉപയോഗിക്കുന്നത്.",
+    "ഒരു ടൺ ഉരുക്ക് നിർമ്മിക്കാൻ ഏകദേശം 10 കി.ഗ്രാം മാംഗനീസ് ആവശ്യമാണ്.",
+    "മറ്റ് അയിരുകൾ: ബോക്സൈറ്റ് – അലുമിനിയം, ഹേമറ്റൈറ്റ് – ഇരുമ്പ്, കലാമിൻ – സിങ്ക്."
+  ],
+  "source": "SCERT Kerala Class X Chemistry (Metallurgy); NCERT Class X Geography – Minerals and Energy Resources; Indian Bureau of Mines – Indian Minerals Yearbook"
+}
