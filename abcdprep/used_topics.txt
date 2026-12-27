@@ -3,3 +3,4 @@
 2026-12-26-am | Day 3 | Geography | Peninsular rivers of India (origins, tributaries, dams)
 2026-12-26-pm | Day 4 | Physics | Light (reflection, refraction, mirrors, lenses, eye defects)
 2026-12-27-am | Day 5 | Indian History | Gandhian movements (Champaran, Non-Cooperation, Dandi, Quit India)
+2026-12-27-pm | Day 6 | Chemistry | Acids, bases and salts (indicators, natural acids, pH values, common salts)
