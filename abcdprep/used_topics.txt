@@ -13,3 +13,4 @@
 2026-12-31-am | Day 13 | Indian History | Revolt of 1857 (causes, key dates, leaders and centres, Act of 1858 and results)
 2026-12-31-pm | Day 14 | Computer/IT | Computer basics (Babbage, CPU, RAM/ROM, memory units, software, compiler/interpreter/assembler)
 2027-01-01-am | Day 15 | Biology | Hormones and endocrine glands (pituitary, thyroid, adrenal, pancreas, hormone disorders)
+2027-01-01-pm | Day 16 | Chemistry | Metals, ores and alloys (properties, record-holding metals, ores, alloy components and uses)
