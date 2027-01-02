@@ -15,3 +15,4 @@
 2027-01-01-am | Day 15 | Biology | Hormones and endocrine glands (pituitary, thyroid, adrenal, pancreas, hormone disorders)
 2027-01-01-pm | Day 16 | Chemistry | Metals, ores and alloys (properties, record-holding metals, ores, alloy components and uses)
 2027-01-02-am | Day 17 | Geography | Solar system (inner/outer planets, Pluto, moons, asteroids, Halley's comet, Chandrayaan-3)
+2027-01-02-pm | Day 18 | Polity | Directive Principles and Fundamental Duties (Articles 36-51, 51A, 42nd and 86th Amendments)
